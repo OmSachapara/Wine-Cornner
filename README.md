@@ -1,4 +1,4 @@
-# Wine Corner
+# Wine Cornner
 
 An e-commerce web application for purchasing wine, built with PHP and MySQL.
 
