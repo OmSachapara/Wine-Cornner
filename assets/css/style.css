@@ -1,0 +1,37 @@
+/* Base theme */
+:root{
+	--wine:#7b0323;
+	--gold:#c9a227;
+	--ink:#161516;
+	--stone:#f8f7f5;
+}
+body{background:var(--stone);color:#222;}
+.navbar{background:linear-gradient(90deg, #000, #2a2a2a);} 
+.navbar-brand{font-weight:700; letter-spacing:0.5px;}
+.navbar-brand img{transition:transform 0.2s ease;}
+.navbar-brand:hover img{transform:scale(1.05);}
+.hero{
+	background: url('../img/hero.jpg') center/cover no-repeat, linear-gradient(180deg, rgba(0,0,0,.4), rgba(0,0,0,.6));
+	min-height: 380px; border-radius: 14px; color:#fff; position:relative; overflow:hidden;
+}
+.hero .overlay{position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,.65));}
+.hero .content{position:relative; z-index:2; padding:60px;}
+.hero .content .row{align-items:center;}
+.hero .content img{transition:transform 0.3s ease;}
+.hero .content img:hover{transform:scale(1.05);}
+.btn-wine{background:var(--wine); color:#fff; border:none;}
+.btn-wine:hover{background:#5e031a; color:#fff;}
+.card-wine{border:0; border-radius:14px; overflow:hidden; box-shadow:0 10px 24px rgba(0,0,0,.06);} 
+.price{color:var(--wine); font-weight:700;}
+.badge-gold{background:var(--gold); color:#000;}
+footer{color:#555;}
+
+/* Responsive */
+@media (max-width: 576px){
+	.hero .content{padding:24px;}
+	.hero .content .row{flex-direction:column;}
+	.hero .content .col-lg-6{margin-bottom:20px;}
+	.hero .content img{max-height:250px !important;}
+	.navbar-brand img{height: 50px !important;}
+	.footer img{height: 140px !important;}
+}
